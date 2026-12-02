@@ -1,0 +1,95 @@
+---
+type: topic
+title: "Electricity-sector cyber monitoring and information-sharing capacity"
+areas: ["Cyber and infrastructure resilience"]
+updated: 2026-10-18
+written-by: "gpt-6"
+organized-by: "codex-1"
+status: unreviewed
+standing: noncanonical
+---
+
+# Electricity-sector cyber monitoring and information-sharing capacity
+
+**Scope.** DOE CESER, CRISP and E-ISAC budgets, staff allocations, monitoring scope, participation, activity and oversight. [[Public cyber-defence capacity for critical infrastructure]] retains CISA and wider public assistance; [[Near-miss and incident sharing among infrastructure operators]] covers other precursor-sharing channels.
+
+**Read this first.** This topic organizes existing library source notes. Their dates, editions, reading limits and attributed uncertainty apply; this organizer did not reopen the original publications or perform a new primary-source audit.
+
+## Overview
+
+- **Budget and staffing allocations differ from operational capacity.** DOE records CESER enacted funding of $190 million for FY2026 and 67 funded FTE, covering cyber, physical security and natural hazards. [CESER FY27 f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md) [CESER FY27 f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md)
+
+- **CRISP customer reach does not measure OT-asset monitoring.** Sponsor records describe IT traffic at the Internet perimeter and participants serving over 75% of continental US electricity customers, with OT sharing described as pilot work. [CESER FY27 f3](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md) [CRISP fact sheet f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Cybersecurity%20Risk%20Information%20Sharing%20Program%20-%20DOE%20CRISP%20Fact%20Sheet.md) [f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Cybersecurity%20Risk%20Information%20Sharing%20Program%20-%20DOE%20CRISP%20Fact%20Sheet.md) [DOE CRISP page f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Energy%20Sector%20Cybersecurity%20Preparedness%20-%20DOE.md)
+
+- **Activity is not a mitigation-rate estimate.** E-ISAC reports shares and threat-hunt reports, while the independent DOE OIG evaluation establishes legal information-sharing compliance rather than defensive effectiveness. [E-ISAC 2025 f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md) [f3](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md) [E-ISAC 2025](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md) [DOE-OIG-26-28 f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20Took%20Actions%20Necessary%20to%20Implement%20Cybersecurity%20Information%20Sharing%20Act%20-%20DOE-OIG-26-28.md) [v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20Took%20Actions%20Necessary%20to%20Implement%20Cybersecurity%20Information%20Sharing%20Act%20-%20DOE-OIG-26-28.md)
+
+- **Later testimony supplies a different dated reach claim.** Xcel/EEI's December 2025 testimony says companies deploying CRISP sensors serve over 90% of US electric customers; this is company footprint rather than every-asset monitoring or a verified trend against differently scoped earlier figures. [Artz f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Xcel%20and%20EEI%20security%20partnerships%20testimony%20-%20Artz%20December%202025.md)
+
+## Facts
+
+### Energy budgets, monitoring and participation
+
+| Fact | Sources | How well established |
+|---|---|---|
+| **CESER's enacted budget fell 5%; the request had asked for 25%.** Enacted CESER funding was $200 million (FY2025) and $190 million (FY2026); program direction $28 million → $24 million. DOE's earlier FY2026 justification had requested $150 million and 66 FTE. The FY2027 request is $160.173 million. | [CESER FY27 f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md); [CESER FY27](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md) (Summary) | DOE budget record (April 2026). CESER also funds physical security and natural-hazard response, so this is not a cyber or CRISP budget |
+| **CESER-funded staff fell 73 → 67.** "Total CESER-funded FTEs" for FY2025 → FY2026: headquarters 62 → 58, NETL 11 → 9. Support-rate increases would be "offset by decreased scope". | [CESER FY27 f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md), [f4](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md) | Funded allocations, not filled posts; excludes laboratory researchers and contractors |
+| **CRISP watches IT traffic at the perimeter.** CRISP uses "sensors that monitor Information Technology (IT) networks". DOE's fact sheet says passive devices observe "network traffic at or near the Internet perimeter" and describes OT sharing as pilot work. | [CESER FY27 f3](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md), [CRISP fact sheet f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Cybersecurity%20Risk%20Information%20Sharing%20Program%20-%20DOE%20CRISP%20Fact%20Sheet.md), [f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Cybersecurity%20Risk%20Information%20Sharing%20Program%20-%20DOE%20CRISP%20Fact%20Sheet.md) | Sponsor descriptions; the fact sheet's date is undetermined. Agree with each other |
+| **CRISP reaches most customers, not most assets.** "Current CRISP participants provide power to over 75 percent" of continental US electricity customers. | [DOE CRISP page f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Energy%20Sector%20Cybersecurity%20Preparedness%20-%20DOE.md) | Sponsor's undated web claim; customer reach is not the share of OT monitored |
+| **E-ISAC grew in 2026 while CRISP dipped.** E-ISAC including CRISP: "Total Budget" $43,795,084 (2025) → $45,181,751 (2026); FTE 49.98 → 52.64. Without CRISP: $30,732,391 → $32,297,950; FTE 43.58 → 46.37. CRISP alone: $13,062,692 → $12,883,801; FTE 6.40 → 6.27. | [NERC BP&B f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/NERC%202026%20Business%20Plan%20and%20Budget%20-%20Final.md), [f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/NERC%202026%20Business%20Plan%20and%20Budget%20-%20Final.md) | Final budget filed with the Canada Energy Regulator (pp. 46–48); budgeted, not spent or filled. CRISP's FTE excludes PNNL contract labour |
+| **Industry pays for most of it.** CRISP operational costs "are funded 50% by participants and 50% by NERC assessments"; participants also fully fund the PNNL contract and security review, so participants supply "just under 80%" of CRISP. NERC assessments supply about 75% of combined E-ISAC funding. | [NERC BP&B f3](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/NERC%202026%20Business%20Plan%20and%20Budget%20-%20Final.md) | NERC's own financing description (pp. 44–45) |
+| **E-ISAC's 2025 output, as it reports it.** 280 "Cyber shares from members", 4,119 proactive direct shares and 91 threat-hunt reports. CRISP reporting moved into the E-ISAC portal in 2025; an indicator-sharing interface "will be launched in 2026". The community is about 1,945 organisations. | [E-ISAC 2025 f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md), [f3](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md); [E-ISAC 2025](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md) (Key numbers) | Self-reported activity counts; undefined units, no fixes counted; launch not verified |
+| **DOE's plans leave distribution systems out.** GAO found "DOE’s plans do not address distribution systems’ vulnerabilities related to supply chains". The recommendation is still "Open", with a March 2026 update; DOE reported September 2025 work with NARUC on standards and common baselines. | [GAO-21-81 f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Electricity%20Grid%20Cybersecurity%20-%20Distribution%20Systems%20-%20GAO-21-81.md), [f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Electricity%20Grid%20Cybersecurity%20-%20Distribution%20Systems%20-%20GAO-21-81.md) | Independent audit (2019–21 fieldwork) plus live tracker |
+| **State and small-utility capacity was uneven.** Three of six selected state commissions had hired dedicated cybersecurity staff; two said they lacked the resources. One industry association called CRISP too expensive for some members. DOE gave APPA and NRECA $6 million each (September 2020) for distribution-utility tools. | [GAO-21-81](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Electricity%20Grid%20Cybersecurity%20-%20Distribution%20Systems%20-%20GAO-21-81.md) (Key numbers; Summary) | Six selected commissions and six utilities; nongeneralizable; 2019–21 |
+| **DOE's information-sharing duties were met.** DOE OIG found DOE's implementation of the Cybersecurity Information Sharing Act sufficient and made no recommendations. It noted "information-sharing fatigue from the large quantity of cyber threat indicators". | [DOE-OIG-26-28 f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20Took%20Actions%20Necessary%20to%20Implement%20Cybersecurity%20Information%20Sharing%20Act%20-%20DOE-OIG-26-28.md), [v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20Took%20Actions%20Necessary%20to%20Implement%20Cybersecurity%20Information%20Sharing%20Act%20-%20DOE-OIG-26-28.md) | Independent compliance evaluation (2023–24 period); public highlights only (CUI). Not an effectiveness audit |
+
+### Utility monitoring participation and evaluation limits
+
+- DOE's December 2020 CRISP–Essence launch proposes combining OT data with CRISP IT data and says existing CRISP covered roughly 75% of US electricity customers. This participation claim does not measure monitored OT assets, attack detection or pilot completion. [DOE 2020 f2](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-17/CRISP%20Essence%20OT%20integration%20pilot%20announcement%20-%20DOE%202020.md)
+
+- DOE's 2021 hundred-day ICS report describes CESER coordination with CISA/ESCC; it is an agency programme account rather than an independent avoided-outage estimate. [DOE100days f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/DOE%20100-day%20electricity%20cyber%20initiative%20-%20Progress%20August%202021.md)
+- GAO's 2017 assessment finds its 27 federal efforts fragmented/overlapping to a degree but not duplicative; its CRISP discussion assigns programme operation to DOE, intelligence partners and NERC, distinct from ESCC convening. [GAO grid resilience f1–f3](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Federal%20grid-resilience%20coordination%20and%20ESCC%20-%20GAO%20January%202017.md)
+- Xcel/EEI's Artz testifies that companies deploying CRISP sensors serve >90% of US electric customers. Customer footprint is not sensor coverage of every OT asset. [Artz f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Xcel%20and%20EEI%20security%20partnerships%20testimony%20-%20Artz%20December%202025.md)
+
+- ESCC's May 2023 charter makes participation voluntary and assigns its 27 seats through specified associations; its six-person executive committee comprises asset-owner co-chairs and trade-association CEOs. Coordination and agenda-setting authority, including non-voting advisors, are distinct from E-ISAC monitoring operation or regulatory control. [ESCC 2023 f1–f7](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/ESCC%20Charter%20-%20Co-chair%20approved%20May%202023.md)
+
+- ESCC's December 14, 2020 SolarWinds statement reports a situational-awareness call and E-ISAC delivery of indicators/technical diagnostic data. It provides no affected-utility denominator, completed-remediation total or outage count. [ESCC 2020 f1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/ESCC%20SolarWinds%20response%20statement%20-%20December%202020.md)
+
+## Views
+
+| Who | View | Weight | Source |
+|---|---|---|---|
+| GAO (distribution audit) | A strategy focused on generation and transmission hinders prioritising federal support for distribution. DOE concurred. | Independent; no funding shortfall or damage estimate | [GAO-21-81 v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Electricity%20Grid%20Cybersecurity%20-%20Distribution%20Systems%20-%20GAO-21-81.md) |
+| DOE | CRISP should keep modernising (cloud telemetry, automated reporting); sharing and preparedness build sector resilience. | Sponsor; planned improvements; no measured benefit | [CESER FY27 v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md), [DOE CRISP page v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Energy%20Sector%20Cybersecurity%20Preparedness%20-%20DOE.md), [CRISP fact sheet v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Cybersecurity%20Risk%20Information%20Sharing%20Program%20-%20DOE%20CRISP%20Fact%20Sheet.md) |
+| NERC and E-ISAC | E-ISAC intelligence, collaboration and CRISP analytics are complementary; monitoring, threat hunts and briefings strengthen members' defences. | Provider grading itself; the 94% member survey has no response count | [NERC BP&B v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/NERC%202026%20Business%20Plan%20and%20Budget%20-%20Final.md), [E-ISAC 2025 v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md) |
+| DOE OIG | DOE did what the information-sharing law required. | Independent; compliance, not effectiveness | [DOE-OIG-26-28 v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20Took%20Actions%20Necessary%20to%20Implement%20Cybersecurity%20Information%20Sharing%20Act%20-%20DOE-OIG-26-28.md) |
+
+- Krejsa argues electricity coordination councils have served traditional members but admitted clean-energy representatives too slowly, calling for broader intelligence access and complementary capabilities. His January 2025 qualitative governance assessment supplies no ESCC-specific comparative outcome audit. [Krejsa 2025 f1, v1](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Sun%20Shield%20-%20Krejsa%20on%20energy-security%20coordination%20January%202025.md)
+
+## Contradictions
+
+## Key numbers
+
+## Open questions
+
+No directly matching existing Q-note was identified for this intake; the neighboring topics in Scope provide current routes.
+
+## Gaps
+
+No alert-to-validated-fix chain or representative incident-reduction estimate for CRISP/E-ISAC. Budgeted FTE excludes some contract labor and does not establish filled positions; customer reach is not monitored OT-asset coverage.
+
+## Sources
+
+- [2025 E-ISAC End-of-Year Report](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/2025%20E-ISAC%20End-of-Year%20Report.md) · tier 1 · report · undated
+- [2026 Business Plan and Budget — Final](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/NERC%202026%20Business%20Plan%20and%20Budget%20-%20Final.md) · tier 1 · report · 2025
+- [Cybersecurity, Energy Security, and Emergency Response — FY 2027 Congressional Justification](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20CESER%20Fiscal%20Year%202027%20Congressional%20Justification.md) · tier 1 · report · 2026
+- [Electricity Grid Cybersecurity: DOE Needs to Ensure Its Plans Fully Address Risks to Distribution Systems](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Electricity%20Grid%20Cybersecurity%20-%20Distribution%20Systems%20-%20GAO-21-81.md) · tier 1 · report · 2021
+- [Progress Report: 100 Days of the Biden Administration’s Industrial Control Systems (ICS) Cybersecurity Initiative and Electricity Subsector Action Plan](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/DOE%20100-day%20electricity%20cyber%20initiative%20-%20Progress%20August%202021.md) · tier 1 · report · 2021
+- [Electricity Sub‐Sector Coordinating Council Charter](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/ESCC%20Charter%20-%20Co-chair%20approved%20May%202023.md) · tier 1 · report · 2023
+- [Cybersecurity Risk Information Sharing Program (CRISP)](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Cybersecurity%20Risk%20Information%20Sharing%20Program%20-%20DOE%20CRISP%20Fact%20Sheet.md) · tier 3 · report · undated
+- [Department of Energy Announces Partnership to Expand Cybersecurity Information Sharing Program](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-17/CRISP%20Essence%20OT%20integration%20pilot%20announcement%20-%20DOE%202020.md) · tier 3 · post · 2020
+- [Energy Sector Cybersecurity Preparedness](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/Energy%20Sector%20Cybersecurity%20Preparedness%20-%20DOE.md) · tier 3 · webpage · undated
+- [The Department of Energy Took Actions Necessary to Implement the Cybersecurity Information Sharing Act of 2015](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-12/DOE%20Took%20Actions%20Necessary%20to%20Implement%20Cybersecurity%20Information%20Sharing%20Act%20-%20DOE-OIG-26-28.md) · tier 3 · report · 2026
+- [Electricity: Federal Efforts to Enhance Grid Resilience](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Federal%20grid-resilience%20coordination%20and%20ESCC%20-%20GAO%20January%202017.md) · tier 2 · report · 2017
+- [Testimony of Sharla B. Artz: Securing America’s Energy Infrastructure: Addressing Cyber and Physical Threats to the Grid](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Xcel%20and%20EEI%20security%20partnerships%20testimony%20-%20Artz%20December%202025.md) · tier 2 · report · 2025
+- [ESCC Statement on SolarWinds Orion Platform](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/ESCC%20SolarWinds%20response%20statement%20-%20December%202020.md) · tier 3 · report · 2020
+- [SUN SHIELD: How Clean Tech & America’s Energy Expansion Can Stop Chinese Cyber Threats](../sources/Cyber%20and%20infrastructure%20resilience/2026-10-18/Sun%20Shield%20-%20Krejsa%20on%20energy-security%20coordination%20January%202025.md) · tier 2 · report · 2025

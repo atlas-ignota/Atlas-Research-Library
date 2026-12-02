@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.inFolder("sources")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: Source
+views:
+  - type: table
+    name: Newest
+    order:
+      - file.name
+      - tier
+      - areas
+      - publisher
+      - issued
+      - found-by
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Tier 1
+    filters:
+      and:
+        - tier == 1
+    order:
+      - file.name
+      - areas
+      - publisher
+      - issued

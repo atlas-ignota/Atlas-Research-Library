@@ -1,0 +1,5 @@
+# Build tooling and review notes stay local: they name private repos and redacted passages.
+build/
+REVIEW.md
+node_modules/
+.obsidian/workspace*.json
